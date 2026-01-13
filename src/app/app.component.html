@@ -1,0 +1,36 @@
+<!-- <div>
+  <label for="numSplits">Enter number of splits: </label>
+  <input type="number" [(ngModel)]="numSplits" id="numSplits" min="1" max="10" />
+</div>
+
+<div class="dynamic-split-screen" *ngIf="numSplits > 0">
+  <div class="split-pane" *ngFor="let split of [].constructor(numSplits); let i = index">
+    <p>Pane {{ i + 1 }}</p>
+  </div>
+</div> -->
+<!-- <img src="https://images.hdqwalls.com/wallpapers/landscape-alpine-mountains-landscape-5k-1k.jpg" alt="Display Image" /> -->
+
+
+<!-- <div>
+  <label for="rows">Number of Rows: </label>
+  <input type="number" [(ngModel)]="rows" id="rows" min="1" />
+
+  <label for="columns">Number of Columns: </label>
+  <input type="number" [(ngModel)]="columns" id="columns" min="1" />
+</div> -->
+
+<!-- <div class="dynamic-grid" *ngIf="rows > 0 && columns > 0">
+  <div class="grid-pane" *ngFor="let cell of [].constructor(rows * columns); let i = index">
+    <p>Pane {{ i + 1 }}</p>
+  </div>
+</div> -->
+
+<!-- <div class="dynamic-grid"
+  [ngStyle]="{'grid-template-rows': generateGridTemplate(rows), 'grid-template-columns': generateGridTemplate(columns)}"
+  *ngIf="rows > 0 && columns > 0"></div>
+<div class="grid-pane" *ngFor="let cell of [].constructor(rows * columns); let i = index">
+  <p>Pane {{ i + 1 }}</p>
+</div> -->
+<!-- </div> -->
+
+<app-gridstack></app-gridstack>

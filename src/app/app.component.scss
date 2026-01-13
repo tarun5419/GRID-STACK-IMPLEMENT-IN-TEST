@@ -1,0 +1,48 @@
+// .dynamic-split-screen {
+//     display: flex;
+//     height: 100vh;
+//   }
+  
+//   .split-pane {
+//     flex: 1; /* Each pane takes equal width */
+//     display: flex;
+//     justify-content: center;
+//     align-items: center;
+//     border: 1px solid #ccc;
+//     background-color: #f9f9f9;
+//   }
+  
+
+
+.dynamic-grid {
+    display: grid;
+    height: 100vh;
+    grid-template-rows: repeat(auto-fill, 1fr); /* Adjust number of rows dynamically */
+    grid-template-columns: repeat(auto-fill, 1fr); /* Adjust number of columns dynamically */
+  }
+  
+  .grid-pane {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid #ccc;
+    background-color: #f0f0f0;
+  }
+
+
+
+
+  .dynamic-grid {
+    display: grid;
+    height: 100vh;
+  }
+  
+  .grid-pane {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid #ccc;
+    background-color: #f0f0f0;
+  }
+  
+  

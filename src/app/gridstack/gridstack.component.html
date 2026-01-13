@@ -1,0 +1,21 @@
+<!-- <div class="grid-stack" #grid>
+    <div class="grid-stack-item" *ngFor="let item of gridItems" [attr.gs-x]="item.x" [attr.gs-y]="item.y" [attr.gs-w]="item.width" [attr.gs-h]="item.height">
+      <div class="grid-stack-item-content">
+        <p>Item {{ item.id }}</p>
+      </div>
+    </div>
+  </div> -->
+  <button type="button" (click)="exportAsHTMLWithCSS()">export()</button>
+
+  <p><b>SIMPLEST</b>: angular example using GridStack API directly, so not really using any angular construct per say other than waiting for DOM rendering</p>
+  <button (click)="add()">add item</button>
+  <!-- <button (click)="delete()">remove item</button> -->
+  <button (click)="delete(1)">remove item1</button>
+  <button (click)="delete(2)">remove item2</button>
+  <button (click)="delete(3)">remove item3</button>
+  <button (click)="delete(4)">remove item4</button>
+  <button (click)="delete(5)">remove item5</button>
+
+  <button (click)="change()">modify item</button>
+  <div class="grid-stack"></div>
+  
